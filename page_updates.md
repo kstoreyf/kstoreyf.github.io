@@ -5,6 +5,13 @@ title: "Updates"
 <!--- subtitle: x --->
 ---
 
+- **August 2026**: I gave a talk and served on a panel at [New Frontiers in Cosmology](https://www.fundacion.udc.es/cosmology-conference-coruna-2026/index.asp?id=90&idioma=EN) in A Coruña, Galicia---and happened to catch a total solar eclipse there :)
+- **July 2026**: I'm participating as a mentor in the DESI Summer Fellowship Program with my collaborator Paul Gontard (Stanford undergraduate), and gave a talk on [How to Give a Technical Presentation](https://docs.google.com/presentation/d/1Oql4Sb8mglXGF7Zpsm9uscIliezXbEVJzfADMxj5gQU/edit?usp=sharing).
+- **June 2026** I attended the [2026 Conference on Physics and AI](https://hai.stanford.edu/events/conference-on-physics-and-ai-pai26) (PAI26) at Stanford's Center for Decoding the Universe.
+- **June 2026**: My collaborator Mahlet Shiferaw defended her PhD! Congrats Mahlet!!
+- **May 2026**: We submitted our [paper](https://arxiv.org/abs/2504.20992) on primodrial non-Gaussianity constraints from Quaia, led by my collaborator Giulio Fabbian.
+- **February 2026**: We ran a [Quasar Bazaar Hack Week](https://www.ifpu.it/focus-week-26-02-02/) at the IFPU in Trieste!
+- **January 2026**: I attended the [Mock NYC 2026](https://mocknyc.owlstown.net/) workshop at the Flatiron Institute in NYC.
 - **December 2025**: I helped organize the [Human Meets AI in Scientific Research Replication Hackathon](https://datascience.stanford.edu/events/center-decoding-universe/hackathon-human-meets-ai-scientific-research-replication) through the Stanford Center for Decoding the Universe.
 - **December 2025**: I gave an outreach talk in Spanish at [Noches Astrónomicas](https://kipac.stanford.edu/events/noches-astronomicas-4) at Stanford!
 - **December 2025**: I attend "Cosmmute" at LBNL, a new efforrt to connect cosmologists across Stanford and Berkeley.
